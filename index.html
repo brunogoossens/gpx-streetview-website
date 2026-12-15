@@ -259,6 +259,17 @@
       max-width: 960px;
     }
 
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .header-nav a:not(.btn) {
+      color: #111;
+    }
+
     .hero {
       text-align: center;
     }
@@ -522,9 +533,12 @@
 
   <header>
     <div class="wordmark">GPX Street View Flythrough</div>
-    <a class="btn btn-primary"
-      href="https://chromewebstore.google.com/detail/gpx-street-view-flythroug/ebpfgdmdcfeahplgplkachgaihacdikn">Add
-      to Chrome</a>
+    <nav class="header-nav">
+      <a href="blog/">Blog</a>
+      <a class="btn btn-primary"
+        href="https://chromewebstore.google.com/detail/gpx-street-view-flythroug/ebpfgdmdcfeahplgplkachgaihacdikn">Add
+        to Chrome</a>
+    </nav>
   </header>
 
   <main>
@@ -743,6 +757,7 @@
   </main>
 
   <footer>
+    <a href="blog/">Blog</a> ·
     <a href="https://gpx-street-viewer.codemountain.be/privacy.html">Privacy Policy</a>
   </footer>
 

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skip points without Street View — GPX Street View Flythrough</title>
+  <meta name="description"
+    content="GPX Street View Flythrough 1.3 shows which parts of your route have no Street View and skips them during playback, so your preview doesn't stop on a black screen." />
+  <link rel="canonical" href="https://gpx-street-viewer.codemountain.be/blog/skip-points-without-street-view.html" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../icon48.png" />
+  <link rel="stylesheet" href="blog.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Skip points without Street View" />
+  <meta property="og:description"
+    content="See which parts of your GPX route have no Street View, and skip them during playback." />
+  <meta property="og:url" content="https://gpx-street-viewer.codemountain.be/blog/skip-points-without-street-view.html" />
+  <meta property="og:image" content="https://gpx-street-viewer.codemountain.be/blog/images/gap-closeup.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Skip points without Street View",
+    "datePublished": "2026-12-15",
+    "image": "https://gpx-street-viewer.codemountain.be/blog/images/gap-closeup.jpg",
+    "mainEntityOfPage": "https://gpx-street-viewer.codemountain.be/blog/skip-points-without-street-view.html"
+  }
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-1010761588"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'AW-1010761588');
+  </script>
+</head>
+
+<body>
+
+  <header>
+    <a class="wordmark" href="../">GPX Street View Flythrough</a>
+    <nav>
+      <a href="./">Blog</a>
+      <a class="btn"
+        href="https://chromewebstore.google.com/detail/gpx-street-view-flythroug/ebpfgdmdcfeahplgplkachgaihacdikn">Add
+        to Chrome</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="eyebrow">New in version 1.3</p>
+    <h1>Skip points without Street View</h1>
+    <p class="meta">15 December 2026</p>
+
+    <p>Not every road has Street View. Forest trails, footpaths, farm tracks and private roads
+      often have none. Until now, the flythrough stopped at each of those points and showed a
+      black screen for the full interval.</p>
+
+    <figure>
+      <img src="images/no-imagery.jpg"
+        alt="Google Maps showing a black screen with the message 'No Street View imagery available here.'" />
+      <figcaption>What a point without Street View looked like during playback.</figcaption>
+    </figure>
+
+    <p>Version 1.3 shows you where these gaps are and skips them during playback.</p>
+
+    <h2>Demo</h2>
+    <p>Playback shows points 1 and 2. Points 3 to 39 have no Street View, so it goes straight
+      from point 2 to point 40 and carries on from there.</p>
+    <figure class="narrow">
+      <video src="images/minimap-demo.mp4" poster="images/minimap-demo-poster.jpg" autoplay muted loop
+        playsinline controls></video>
+      <figcaption>Playback skips the grey part of the route.</figcaption>
+    </figure>
+
+    <h2>Grey on the minimap</h2>
+    <p>As soon as you load a GPX file, the extension checks the whole route. The parts without
+      Street View turn grey on the minimap, and the route summary says how many points have
+      none.</p>
+    <figure class="narrow">
+      <img src="images/panel-route.jpg"
+        alt="Side panel with a 45 km loop on the minimap; most of the route is grey and the summary says 332 points have no Street View" />
+      <figcaption>A 45 km hike: most of it is on trails without Street View.</figcaption>
+    </figure>
+
+    <p>Zoom in and each point without Street View gets a crossed-out camera.</p>
+    <figure class="narrow">
+      <img src="images/gap-closeup.jpg" alt="Zoomed-in minimap with crossed-out camera icons on the grey points" />
+    </figure>
+
+    <h2>Turn it off</h2>
+    <p>Skipping is on by default. To see every point anyway, open <strong>Settings</strong> in the
+      side panel and turn off <strong>Skip points without Street View while playing</strong>.
+      Playback then stops at those points for 1.5 seconds instead of skipping them.</p>
+    <figure class="narrow">
+      <img src="images/setting.jpg" alt="The Settings section with 'Skip points without Street View while playing' turned on" />
+    </figure>
+
+    <p><strong>Previous point</strong>, <strong>Next point</strong> and clicking the minimap still go
+      to any point, grey or not.</p>
+
+    <h2>How it works</h2>
+    <ul>
+      <li>Before playback, the extension looks at Google's Street View coverage around each
+        point. A point with no Street View within 40 m is marked grey.</li>
+      <li>That check is an estimate. During playback, Google Maps has the final word: if a point
+        turns out to have no Street View after all, playback moves on right away. If a point marked
+        as covered turns out to be empty, it turns grey.</li>
+      <li>No API key or account is needed, and your GPX file never leaves your browser.</li>
+    </ul>
+
+    <div class="cta">
+      <p>Version 1.3 updates automatically in Chrome. New to GPX Street View Flythrough? It's free
+        for routes up to 50 km.</p>
+      <a class="btn"
+        href="https://chromewebstore.google.com/detail/gpx-street-view-flythroug/ebpfgdmdcfeahplgplkachgaihacdikn">Add
+        to Chrome</a>
+    </div>
+  </main>
+
+  <footer>
+    <a href="../">Home</a>
+    <a href="./">Blog</a>
+    <a href="../privacy.html">Privacy Policy</a>
+  </footer>
+
+</body>
+
+</html>

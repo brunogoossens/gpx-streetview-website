@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://gpx-street-viewer.codemountain.be/privacy.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -23,5 +23,17 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gpx-street-viewer.codemountain.be/blog/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gpx-street-viewer.codemountain.be/blog/skip-points-without-street-view.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

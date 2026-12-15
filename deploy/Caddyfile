@@ -1,0 +1,6 @@
+# Caddy reverse proxy for the GPX Street View website (app on 127.0.0.1:8004, see deploy/gpx-street-view.service).
+# Replaces the old file_server block for gpx-street-viewer.codemountain.be in /etc/caddy/Caddyfile.
+gpx-street-viewer.codemountain.be {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8004
+}

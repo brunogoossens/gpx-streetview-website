@@ -1,0 +1,24 @@
+# systemd unit for the GPX Street View website (VPS: user bruno, ~/projects/gpx-street-view, port 8004)
+# Install:  sudo cp deploy/gpx-street-view.service /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now gpx-street-view
+[Unit]
+Description=GPX Street View website (Node.js) on port 8004
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bruno
+WorkingDirectory=/home/bruno/projects/gpx-street-view
+Environment=NODE_ENV=production
+Environment=PORT=8004
+# Only listen locally, Caddy is in front
+Environment=HOST=127.0.0.1
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

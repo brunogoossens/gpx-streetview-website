@@ -1,3 +1,2 @@
-# Built by scripts/build_blog.py (on the server every night from cron)
-/blog/*.html
-/sitemap.xml
+node_modules/
+.DS_Store

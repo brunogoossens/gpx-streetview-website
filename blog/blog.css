@@ -135,6 +135,40 @@ figcaption {
   margin-top: 8px;
 }
 
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.pair figure {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0 28px;
+  font-size: 15px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  border-bottom: 1px solid #111;
+  font-weight: 600;
+}
+
+ol {
+  padding-left: 22px;
+}
+
 .cta {
   border: 1px solid #111;
   padding: 24px;
